@@ -251,7 +251,7 @@ export default function StructuredData() {
         { "@type": "City", "name": "Liverpool" },
         { "@type": "City", "name": "Knowsley" },
       ],
-      "description": "General domestic plumbing across Liverpool and Knowsley — leaks, taps, toilets, drains, showers, and bathroom fitting.",
+      "description": "General domestic plumbing across Liverpool and Knowsley — leaks, taps, toilets, drains and showers.",
       "url": "https://liverpoolsplumber.co.uk/plumbing",
     },
     '/gas-safety-certificate-liverpool': {

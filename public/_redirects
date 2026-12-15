@@ -1,3 +1,9 @@
+# Bathroom pages removed 15 Dec 2026 (Paul does not do bathrooms): send old links to Plumbing
+/bathroom-fitting-liverpool        /plumbing   301
+/bathroom-fitting-liverpool.html   /plumbing   301
+/accessible-bathrooms-liverpool        /plumbing   301
+/accessible-bathrooms-liverpool.html   /plumbing   301
+
 # --- BetterWays SEO pages (static, additive) — explicit passthrough so SPA catch-all never hijacks them ---
 /boiler-repair-huyton   /boiler-repair-huyton.html   200
 /boiler-repair-knowsley   /boiler-repair-knowsley.html   200
@@ -6,8 +12,6 @@
 /emergency-plumber-liverpool   /emergency-plumber-liverpool.html   200
 /gas-safety-certificate-liverpool   /gas-safety-certificate-liverpool.html   200
 /24-hour-plumber-liverpool   /24-hour-plumber-liverpool.html   200
-/accessible-bathrooms-liverpool   /accessible-bathrooms-liverpool.html   200
-/bathroom-fitting-liverpool   /bathroom-fitting-liverpool.html   200
 /baxi-boiler-liverpool   /baxi-boiler-liverpool.html   200
 /blocked-drains-liverpool   /blocked-drains-liverpool.html   200
 /blocked-toilet-emergency-liverpool   /blocked-toilet-emergency-liverpool.html   200

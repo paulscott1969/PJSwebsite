@@ -19,28 +19,6 @@ const galleryCategories = [
     ]
   },
   {
-    id: 'bathrooms',
-    title: 'Bathroom Installations',
-    description: 'Full bathroom renovations covering everything from under-floor pipework to premium finishing details.',
-    images: [
-      { src: '/images/gallery/bathroom-renovation-bathtub-sink-installation-work.webp', alt: 'Full bathroom renovation bathtub and sink installation Liverpool' },
-      { src: '/images/gallery/bathroom-renovation-near-completion.webp', alt: 'Bathroom renovation near completion by PJS Plumbing Liverpool' },
-      { src: '/images/gallery/bathroom-toilet-installation-modern-renovation-flooring.webp', alt: 'Modern bathroom toilet installation and renovation Liverpool' },
-      { src: '/images/gallery/black-framed-bath-screen-installation-modern-bathroom.webp', alt: 'Black framed bath screen installation modern bathroom Liverpool' },
-      { src: '/images/gallery/black-stone-vessel-sink-installation-modern-bathroom-uk.webp', alt: 'Black stone vessel sink installation modern bathroom UK' },
-      { src: '/images/gallery/glass-shower-enclosure-installation-modern-bathroom.webp', alt: 'Glass shower enclosure installation modern bathroom Liverpool' },
-      { src: '/images/gallery/walk-in-shower-tray-installation-glass-screen-bathroom-renovation-uk.webp', alt: 'Walk-in shower tray and glass screen installation Liverpool' },
-      { src: '/images/gallery/modern-bathroom-vanity-radiator-installation-design.webp', alt: 'Modern bathroom vanity and radiator installation Liverpool' },
-      { src: '/images/gallery/concealed-toilet-cistern-installation-hidden-plumbing-uk.webp', alt: 'Concealed toilet cistern installation Liverpool by PJS Plumbing' },
-      { src: '/images/gallery/wall-hung-toilet-installation-concealed-cistern-plumbing.webp', alt: 'Wall hung toilet concealed cistern installation Liverpool' },
-      { src: '/images/gallery/toilet-and-sink-installation-bathroom-renovation.webp', alt: 'Toilet and sink installation bathroom renovation Liverpool' },
-      { src: '/images/gallery/toilet-and-sink-installation-bathroom-renovation(1).webp', alt: 'Bathroom renovation toilet and sink installation Knowsley' },
-      { src: '/images/gallery/toilet-installation-bathroom-renovation-floor-prep.webp', alt: 'Toilet installation bathroom renovation Liverpool' },
-      { src: '/images/gallery/toilet-installation-bathroom-renovation-plumbing-work.webp', alt: 'Toilet installation plumbing work Liverpool by PJS Plumbing' },
-      { src: '/images/gallery/toilet-installation-bathroom-renovation-work-in-progress.webp', alt: 'Bathroom renovation work in progress Liverpool' },
-    ]
-  },
-  {
     id: 'pipework',
     title: 'Pipework & Repairs',
     description: 'Tracing hidden leaks, replacing water-damaged pipes, and carrying out drainage repairs that last.',

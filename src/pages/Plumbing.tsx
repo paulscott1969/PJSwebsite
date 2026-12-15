@@ -27,7 +27,7 @@ const faqSchema = {
       "name": "What plumbing work do you cover?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Pretty much everything — leaks, taps, toilets, blocked drains, shower installations, bathroom fitting, cylinder and tank work, and general pipework. If it involves water in your home, Paul can usually help. Ring him on 0151 440 2614."
+        "text": "Pretty much everything — leaks, taps, toilets, blocked drains, shower installations, cylinder and tank work, and general pipework. If it involves water in your home, Paul can usually help. Ring him on 0151 440 2614."
       }
     },
     {
@@ -36,14 +36,6 @@ const faqSchema = {
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Paul offers a 24/7 emergency service for urgent plumbing problems across Liverpool and Knowsley. For non-emergencies, he'll find a time that suits you — usually within a few days."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Do you fit new bathrooms?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes — from a like-for-like suite replacement to a full bathroom refit. Paul handles the plumbing side and can recommend good tilers and decorators if the job needs it."
       }
     }
   ]
@@ -78,12 +70,6 @@ const plumbingServices = [
     icon: Wrench,
     title: 'Shower installation & repair',
     desc: 'New shower trays and enclosures, electric shower fitting, power showers, or fixing the one that\'s lost its pressure — Paul handles the plumbing side of it.',
-    color: 'bg-blue-50 text-blue-600',
-  },
-  {
-    icon: Wrench,
-    title: 'Bathroom suites',
-    desc: 'Replacing an old suite with a new one, or fitting out a new bathroom — Paul does the pipework and connections, working alongside your tiler if needed.',
     color: 'bg-blue-50 text-blue-600',
   },
   {
