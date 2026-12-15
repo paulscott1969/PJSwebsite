@@ -2,6 +2,7 @@ import React from 'react';
 import { Phone, Award, ShieldCheck, Clock, CheckCircle2, User } from 'lucide-react';
 import { motion } from 'motion/react';
 import SEO from '@/components/SEO';
+import QuoteForm from '@/components/QuoteForm';
 
 export default function About() {
   return (
@@ -24,6 +25,9 @@ export default function About() {
           </div>
         </div>
       </section>
+
+      {/* Quote form, directly under the hero */}
+      <QuoteForm source="about" />
 
       {/* Main Content */}
       <section className="py-24">

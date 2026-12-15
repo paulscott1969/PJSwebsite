@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { Phone, ArrowRight, ShieldCheck, Clock, Award, CheckCircle2, Wrench, Flame, Droplets, Thermometer, MapPin, Star, ExternalLink } from 'lucide-react';
 import { motion } from 'motion/react';
 import SEO from '@/components/SEO';
+import QuoteForm from '@/components/QuoteForm';
 import HomeFAQ from '@/components/HomeFAQ';
 
 export default function Home() {
@@ -148,6 +149,9 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      {/* Quote form, directly under the hero */}
+      <QuoteForm source="home" />
 
       {/* Trust Strip */}
       <div className="bg-white py-8 shadow-sm">

@@ -1,6 +1,7 @@
 import React from 'react';
 import { Phone, CheckCircle2, Flame, ShieldCheck, Wrench, Calendar, AlertTriangle, MapPin } from 'lucide-react';
 import SEO from '@/components/SEO';
+import QuoteForm from '@/components/QuoteForm';
 
 const faqSchema = {
   "@context": "https://schema.org",
@@ -100,6 +101,9 @@ export default function BoilerRepairKnowsley() {
           </div>
         </div>
       </section>
+
+      {/* Quote form, directly under the hero */}
+      <QuoteForm source="boiler-repair-knowsley" />
 
       {/* Common faults */}
       <section className="py-24">

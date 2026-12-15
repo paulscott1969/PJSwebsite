@@ -2,6 +2,7 @@ import React from 'react';
 import { MapPin, Phone, CheckCircle2, ArrowRight } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import SEO from '@/components/SEO';
+import QuoteForm from '@/components/QuoteForm';
 
 export default function ServiceAreas() {
   const areas = [
@@ -63,6 +64,9 @@ export default function ServiceAreas() {
           </div>
         </div>
       </section>
+
+      {/* Quote form, directly under the hero */}
+      <QuoteForm source="service-areas" />
 
       {/* Areas Grid */}
       <section className="py-24">

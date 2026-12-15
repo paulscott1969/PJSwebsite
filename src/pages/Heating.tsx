@@ -1,6 +1,7 @@
 import React from 'react';
 import { Phone, CheckCircle2, Thermometer, ShieldCheck, Wrench, Droplets } from 'lucide-react';
 import SEO from '@/components/SEO';
+import QuoteForm from '@/components/QuoteForm';
 
 const faqSchema = {
   "@context": "https://schema.org",
@@ -127,6 +128,9 @@ export default function Heating() {
           </div>
         </div>
       </section>
+
+      {/* Quote form, directly under the hero */}
+      <QuoteForm source="heating" />
 
       {/* Services Grid */}
       <section className="py-24">

@@ -1,6 +1,7 @@
 import React from 'react';
 import { Phone, Clock, AlertTriangle, CheckCircle2, MapPin } from 'lucide-react';
 import SEO from '@/components/SEO';
+import QuoteForm from '@/components/QuoteForm';
 
 const faqSchema = {
   "@context": "https://schema.org",
@@ -109,6 +110,9 @@ export default function EmergencyPlumberLiverpool() {
           </div>
         </div>
       </section>
+
+      {/* Quote form, directly under the hero */}
+      <QuoteForm source="emergency-plumber-liverpool" />
 
       {/* What counts as emergency */}
       <section className="py-24">

@@ -1,6 +1,7 @@
 import React from 'react';
 import { Phone, Clock, AlertTriangle, CheckCircle2, MapPin, ShieldCheck } from 'lucide-react';
 import SEO from '@/components/SEO';
+import QuoteForm from '@/components/QuoteForm';
 
 const faqSchema = {
   "@context": "https://schema.org",
@@ -95,6 +96,9 @@ export default function EmergencyPlumberPrescot() {
           </div>
         </div>
       </section>
+
+      {/* Quote form, directly under the hero */}
+      <QuoteForm source="emergency-plumber-prescot" />
 
       {/* Trust strip */}
       <section className="bg-white py-16">

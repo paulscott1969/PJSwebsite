@@ -2,6 +2,7 @@ import React from 'react';
 import { Plus, Minus, Phone, HelpCircle } from 'lucide-react';
 import { motion, AnimatePresence } from 'motion/react';
 import SEO from '@/components/SEO';
+import QuoteForm from '@/components/QuoteForm';
 
 const faqs = [
   {
@@ -90,6 +91,9 @@ export default function FAQ() {
           </p>
         </div>
       </section>
+
+      {/* Quote form, directly under the hero */}
+      <QuoteForm source="faq" />
 
       {/* FAQ List */}
       <section className="py-24">

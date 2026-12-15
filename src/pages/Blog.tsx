@@ -2,6 +2,7 @@ import React, { useEffect, useState } from 'react';
 import { Clock, Tag, ArrowRight } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import SEO from '@/components/SEO';
+import QuoteForm from '@/components/QuoteForm';
 
 interface BlogPost {
   slug: string;
@@ -55,6 +56,9 @@ export default function Blog() {
           </div>
         </div>
       </section>
+
+      {/* Quote form, directly under the hero */}
+      <QuoteForm source="blog" />
 
       {/* Blog cards */}
       <section className="py-24">

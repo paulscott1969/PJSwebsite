@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
 import { Phone, X, ZoomIn } from 'lucide-react';
 import SEO from '@/components/SEO';
+import QuoteForm from '@/components/QuoteForm';
 
 const galleryCategories = [
   {
@@ -90,6 +91,9 @@ export default function Gallery() {
           </motion.p>
         </div>
       </div>
+
+      {/* Quote form, directly under the hero */}
+      <QuoteForm source="gallery" />
 
       {/* Gallery Grid */}
       <div className="bg-white py-12">

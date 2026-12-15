@@ -1,6 +1,7 @@
 import React from 'react';
 import { Phone, ShieldCheck, CheckCircle2, FileText, Clock } from 'lucide-react';
 import SEO from '@/components/SEO';
+import QuoteForm from '@/components/QuoteForm';
 
 const faqSchema = {
   "@context": "https://schema.org",
@@ -93,6 +94,9 @@ export default function GasSafetyCertificateLiverpool() {
           </div>
         </div>
       </section>
+
+      {/* Quote form, directly under the hero */}
+      <QuoteForm source="gas-safety-certificate-liverpool" />
 
       {/* Legal requirement section */}
       <section className="py-24">

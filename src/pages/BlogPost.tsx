@@ -4,6 +4,7 @@ import ReactMarkdown from 'react-markdown';
 import remarkGfm from 'remark-gfm';
 import { ArrowLeft, Clock, Tag } from 'lucide-react';
 import SEO from '@/components/SEO';
+import QuoteForm from '@/components/QuoteForm';
 
 // ---------------------------------------------------------------------------
 // Frontmatter types
@@ -282,6 +283,9 @@ export default function BlogPost() {
                 </div>
               </div>
             </div>
+
+            {/* Quote form, directly under the article header */}
+            <QuoteForm source={`blog/${slug}`} variant="inline" />
 
             {/* ---- Markdown content ---- */}
             <div className="prose prose-lg prose-blue max-w-none text-gray-700">

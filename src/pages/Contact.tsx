@@ -183,7 +183,7 @@ export default function Contact() {
             </div>
 
             {/* Contact Form */}
-            <div className="rounded-3xl bg-white p-8 shadow-2xl ring-1 ring-black/5 lg:p-12">
+            <div className="order-first rounded-3xl bg-white p-8 shadow-2xl ring-1 ring-black/5 lg:order-none lg:p-12">
               {formState === 'success' ? (
                 <div className="text-center py-12">
                   <div className="mx-auto mb-6 flex h-20 w-20 items-center justify-center rounded-full bg-green-100 text-green-600">
