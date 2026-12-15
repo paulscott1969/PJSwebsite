@@ -117,7 +117,8 @@ export default function Footer() {
               Website by <a href="https://sensflow.in" target="_blank" rel="noopener noreferrer" className="hover:text-blue-400">Sensflow</a>
             </p>
           </div>
-          <div className="flex gap-6 text-xs opacity-60">
+          <div className="flex flex-wrap gap-6 text-xs opacity-60">
+            <a href="/privacy-policy" className="hover:text-white">Privacy policy</a>
             <a href="tel:01514402614" className="hover:text-white">Tel: 0151 440 2614</a>
             <a href="https://www.gassaferegister.co.uk/checkbusiness?bid=HLlbZxceM%252fmirePRUTS9Cw%253d%253d&cp=X4%252f9g6W4dHiAXQ6u1cr%252bRul1hBObcEL30E%252bYedIZhds%253d" target="_blank" rel="noopener noreferrer" className="hover:text-white">Gas Safe #221708</a>
           </div>
