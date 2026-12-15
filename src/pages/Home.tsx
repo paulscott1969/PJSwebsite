@@ -121,7 +121,7 @@ export default function Home() {
                     transition={{ delay: 0.5 }}
                     className="will-change-transform relative z-20 -mb-8 aspect-square overflow-hidden rounded-2xl bg-blue-700 shadow-2xl ring-4 ring-white/10"
                   >
-                    <img src="/images/gallery/bathroom-renovation-near-completion.webp" alt="Completed bathroom renovation with new suite fitted by PJS Plumbing in Merseyside" loading="lazy" decoding="async" className="relative z-10 h-full w-full object-cover transition-opacity duration-300 hover:opacity-90" {...imgAttrs('/images/gallery/bathroom-renovation-near-completion.webp', '(min-width: 1024px) 220px, 50vw')} />
+                    <img src="/images/gallery/boiler-internal-repair-gas-heating-system-service.webp" alt="Gas boiler opened up for a repair by Paul Scott in Merseyside" loading="lazy" decoding="async" className="relative z-10 h-full w-full object-cover transition-opacity duration-300 hover:opacity-90" {...imgAttrs('/images/gallery/boiler-internal-repair-gas-heating-system-service.webp', '(min-width: 1024px) 220px, 50vw')} />
                   </motion.div>
 
                   <motion.div
@@ -141,7 +141,7 @@ export default function Home() {
                     transition={{ delay: 0.7 }}
                     className="will-change-transform relative z-10 aspect-[4/5] overflow-hidden rounded-2xl bg-blue-800 shadow-2xl ring-4 ring-white/10 -ml-4"
                   >
-                    <img src="/images/gallery/glass-shower-enclosure-installation-modern-bathroom.webp" alt="Glass shower enclosure fitted during a bathroom install by PJS Plumbing Liverpool" loading="lazy" decoding="async" className="relative z-10 h-full w-full object-cover transition-opacity duration-300 hover:opacity-90" {...imgAttrs('/images/gallery/glass-shower-enclosure-installation-modern-bathroom.webp', '(min-width: 1024px) 220px, 50vw')} />
+                    <img src="/images/gallery/hidden-water-pipe-leak-repair-wall-damage.webp" alt="Hidden pipe leak traced and repaired by Paul Scott in Liverpool" loading="lazy" decoding="async" className="relative z-10 h-full w-full object-cover transition-opacity duration-300 hover:opacity-90" {...imgAttrs('/images/gallery/hidden-water-pipe-leak-repair-wall-damage.webp', '(min-width: 1024px) 220px, 50vw')} />
                   </motion.div>
                 </div>
                 <div className="absolute top-1/2 left-1/2 -z-10 h-64 w-64 -translate-x-1/2 -translate-y-1/2 rounded-full bg-blue-500/20 blur-3xl" />

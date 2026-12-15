@@ -92,8 +92,8 @@ export default function Plumbing() {
     <>
       <SEO
         title="Plumber Liverpool | Taps, Leaks, Toilets, Drains & More"
-        description="General plumbing across Liverpool and Knowsley. Leaks, taps, toilets, blocked drains, showers, bathroom fitting — Paul Scott, local plumber, 40 years experience. Call 0151 440 2614."
-        keywords="plumber liverpool, plumbing liverpool, tap repair liverpool, leak repair liverpool, blocked drain liverpool, bathroom plumber liverpool, local plumber knowsley"
+        description="General plumbing across Liverpool and Knowsley. Leaks, taps, toilets, blocked drains, showers — Paul Scott, local plumber, 40 years experience. Call 0151 440 2614."
+        keywords="plumber liverpool, plumbing liverpool, tap repair liverpool, leak repair liverpool, blocked drain liverpool, local plumber knowsley"
         canonical="https://liverpoolsplumber.co.uk/plumbing"
       />
       <script
@@ -113,7 +113,7 @@ export default function Plumbing() {
               Plumbing Services in Liverpool &amp; Knowsley
             </h1>
             <p className="mb-8 text-xl text-blue-100/90 leading-relaxed">
-              Dripping tap, leaking pipe, blocked drain, new bathroom — whatever the job, Paul at PJS Plumbing has been sorting plumbing problems across Liverpool and Knowsley for 40 years. You call him, he comes out, he fixes it. No fuss.
+              Dripping tap, leaking pipe, blocked drain — whatever the job, Paul at PJS Plumbing has been sorting plumbing problems across Liverpool and Knowsley for 40 years. You call him, he comes out, he fixes it. No fuss.
             </p>
             <div className="flex flex-col gap-4 sm:flex-row">
               <a

@@ -49,7 +49,7 @@ const servicesList = [
     cardBg: 'bg-green-50',
     title: 'General Plumbing',
     path: '/plumbing',
-    desc: 'Taps, toilets, showers, blocked drains, bathroom suites, pipework — the full range of domestic plumbing. From a dripping tap to a full bathroom fit.',
+    desc: 'Taps, toilets, showers, blocked drains, pipework — the full range of domestic plumbing. From a dripping tap to a burst pipe.',
     features: ['Leaks & drips', 'Tap & toilet repairs', 'Shower installation'],
     quote: '"Fixed a dripping tap that three other plumbers said wasn\'t worth bothering with. Paul sorted it in 15 minutes."',
   },

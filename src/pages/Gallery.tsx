@@ -26,7 +26,6 @@ const galleryCategories = [
     description: 'Tracing hidden leaks, replacing water-damaged pipes, and carrying out drainage repairs that last.',
     images: [
       { src: '/images/gallery/bathroom-drain-pipe-repair-water-damage-floor.webp', alt: 'Bathroom drain pipe repair water damage Liverpool' },
-      { src: '/images/gallery/bathroom-plumbing-pipe-installation-floor-renovation.webp', alt: 'Bathroom plumbing pipe installation floor renovation Liverpool' },
       { src: '/images/gallery/bathroom-sink-drain-installation-plumbing-tools.webp', alt: 'Bathroom sink drain installation Liverpool by PJS Plumbing' },
       { src: '/images/gallery/hidden-pipe-leak-wall-damage-repair-plumbing.webp', alt: 'Hidden pipe leak wall damage repair Liverpool' },
       { src: '/images/gallery/hidden-water-pipe-leak-repair-wall-damage.webp', alt: 'Hidden water pipe leak repair wall damage Liverpool' },
@@ -67,8 +66,8 @@ export default function Gallery() {
     <>
       <SEO 
         title="Plumbing & Heating Work Gallery | Liverpool & Knowsley | PJS Plumbing"
-        description="Photos of Paul's plumbing and heating work across Liverpool and Knowsley — boiler installations, bathroom fits, pipe repairs and more. Every job done by Paul personally."
-        keywords="plumbing gallery liverpool, boiler installation photos, bathroom renovation liverpool, plumbing work knowsley, heating engineer photos merseyside"
+        description="Photos of Paul's plumbing and heating work across Liverpool and Knowsley — boiler installations, pipe repairs and more. Every job done by Paul personally."
+        keywords="plumbing gallery liverpool, boiler installation photos, plumbing work knowsley, heating engineer photos merseyside"
         canonical="https://liverpoolsplumber.co.uk/gallery"
       />
 
