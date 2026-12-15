@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
 import { Phone, X, ZoomIn } from 'lucide-react';
 import SEO from '@/components/SEO';
+import { imgAttrs } from '@/lib/imageMeta';
 import QuoteForm from '@/components/QuoteForm';
 
 const galleryCategories = [
@@ -125,6 +126,7 @@ export default function Gallery() {
                     <img 
                       src={img.src} 
                       alt={img.alt} 
+                      {...imgAttrs(img.src, '(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw')}
                       loading="lazy"
                       decoding="async"
                       className="absolute inset-0 h-full w-full object-cover transition-opacity duration-300 group-hover:opacity-90"

@@ -2,6 +2,7 @@ import React from 'react';
 import { Phone, Award, ShieldCheck, Clock, CheckCircle2, User } from 'lucide-react';
 import { motion } from 'motion/react';
 import SEO from '@/components/SEO';
+import { imgAttrs } from '@/lib/imageMeta';
 import QuoteForm from '@/components/QuoteForm';
 
 export default function About() {
@@ -68,7 +69,7 @@ export default function About() {
                   className="h-full w-full object-cover rounded-3xl"
                   loading="lazy"
                   decoding="async"
-                width="1536" height="2048" />
+                {...imgAttrs('/images/owner/paul-plumbing-expert-standing-by-company-van-pjs-uk.webp', '(min-width: 1024px) 560px, 100vw')} />
               </div>
               <div className="absolute -bottom-8 -left-8 rounded-3xl bg-blue-600 p-8 text-white shadow-xl">
                 <p className="text-4xl font-black">40+</p>

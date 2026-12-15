@@ -2,6 +2,7 @@ import React from 'react';
 import { MapPin, Phone, CheckCircle2, ArrowRight } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import SEO from '@/components/SEO';
+import { imgAttrs } from '@/lib/imageMeta';
 import QuoteForm from '@/components/QuoteForm';
 
 export default function ServiceAreas() {
@@ -138,7 +139,7 @@ export default function ServiceAreas() {
                   alt="PJS Plumbing and Heating service van parked at a residential property, serving Liverpool and Knowsley"
                   className="h-full w-full object-cover rounded-3xl"
                   loading="lazy"
-                width="1200" height="1096" />
+                {...imgAttrs('/images/owner/plumbing-service-van-branding-residential-driveway.webp', '(min-width: 1024px) 560px, 100vw')} />
               </div>
               <ul className="space-y-4">
                 {[
