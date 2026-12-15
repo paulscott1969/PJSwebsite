@@ -41,47 +41,6 @@ const faqSchema = {
   ]
 };
 
-const localBusinessSchema = {
-  "@context": "https://schema.org",
-  "@type": "PlumbingBusiness",
-  "name": "PJS Plumbing & Heating Services",
-  "telephone": "0151 440 2614",
-  "url": "https://liverpoolsplumber.co.uk",
-  "areaServed": [
-    { "@type": "City", "name": "Knowsley" },
-    { "@type": "City", "name": "Huyton" },
-    { "@type": "City", "name": "Prescot" },
-    { "@type": "City", "name": "Kirkby" },
-    { "@type": "City", "name": "Halewood" }
-  ],
-  "hasCredential": {
-    "@type": "EducationalOccupationalCredential",
-    "name": "Gas Safe Registration",
-    "credentialCategory": "Professional Certification",
-    "recognizedBy": {
-      "@type": "Organization",
-      "name": "Gas Safe Register",
-      "url": "https://www.gassaferegister.co.uk/"
-    },
-    "identifier": "221708"
-  },
-  "knowsAbout": [
-    "Boiler Repair",
-    "Boiler Servicing",
-    "Emergency Plumbing",
-    "Central Heating",
-    "Gas Safety Certificates",
-    "General Plumbing"
-  ],
-  "address": {
-    "@type": "PostalAddress",
-    "addressLocality": "Liverpool",
-    "addressRegion": "Merseyside",
-    "postalCode": "L36 9XE",
-    "addressCountry": "GB"
-  }
-};
-
 const commonFaults = [
   { title: 'No heating or hot water', desc: "Often a diverter valve, thermostat, or pump issue. Paul will diagnose it quickly and tell you what it needs before he starts." },
   { title: 'Boiler keeps locking out', desc: "Low pressure, a faulty flame sensor, or a blocked condensate pipe. Common across older Knowsley housing stock." },
@@ -105,10 +64,6 @@ export default function BoilerRepairKnowsley() {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema) }}
       />
 
       {/* Hero */}

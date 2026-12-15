@@ -4,77 +4,10 @@ import { useLocation } from 'react-router-dom';
 export default function StructuredData() {
   const location = useLocation();
 
-  const baseSchema = {
-    "@context": "https://schema.org",
-    "@type": "Plumber",
-    "name": "PJS Plumbing & Heating Services",
-    "image": "https://liverpoolsplumber.co.uk/images/owner/plumbing-service-van-branding-residential-driveway.webp",
-    "@id": "https://liverpoolsplumber.co.uk",
-    "url": "https://liverpoolsplumber.co.uk",
-    "telephone": "0151 440 2614",
-    "priceRange": "££",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "48 Archway Rd",
-      "addressLocality": "Liverpool",
-      "addressRegion": "Merseyside",
-      "postalCode": "L36 9XE",
-      "addressCountry": "GB"
-    },
-    "geo": {
-      "@type": "GeoCoordinates",
-      "latitude": 53.4084,
-      "longitude": -2.9916
-    },
-    "openingHoursSpecification": {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": [
-        "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"
-      ],
-      "opens": "07:00",
-      "closes": "20:00"
-    },
-    "areaServed": [
-      { "@type": "City", "name": "Liverpool" },
-      { "@type": "City", "name": "Knowsley" },
-      { "@type": "City", "name": "Huyton" },
-      { "@type": "City", "name": "Prescot" },
-      { "@type": "City", "name": "Whiston" },
-      { "@type": "City", "name": "Rainhill" },
-      { "@type": "City", "name": "St Helens" },
-      { "@type": "City", "name": "Halewood" }
-    ],
-    "hasCredential": {
-      "@type": "EducationalOccupationalCredential",
-      "name": "Gas Safe Registration",
-      "credentialCategory": "Professional Certification",
-      "recognizedBy": {
-        "@type": "Organization",
-        "name": "Gas Safe Register",
-        "url": "https://www.gassaferegister.co.uk/"
-      },
-      "identifier": "221708"
-    },
-    "knowsAbout": [
-      "Emergency Plumbing",
-      "Boiler Repair",
-      "Boiler Servicing",
-      "Central Heating Installation",
-      "Central Heating Repairs",
-      "Gas Safety Certificates",
-      "Landlord CP12 Certificates",
-      "General Plumbing",
-      "Powerflushing",
-      "Radiator Installation"
-    ],
-    "description": "PJS Plumbing & Heating Services: 40 years experience in Liverpool and Knowsley. Gas Safe registered (Reg #221708). Emergency plumbing, boiler repair & servicing, central heating installation & repairs, gas safety certificates, and general plumbing.",
-    "sameAs": [
-      "https://www.facebook.com/TheHuytonPlumber/",
-      "https://www.instagram.com/paulyplumb1969"
-    ]
-  };
-
-  const schemas: any[] = [baseSchema];
+  // The business entity itself lives once in index.html (same @id and details as the
+  // static pages). Here we only add per-route breadcrumbs and services that point to it.
+  const BUSINESS = { "@id": "https://liverpoolsplumber.co.uk/#business" };
+  const schemas: any[] = [];
 
   // Breadcrumb per route
   const breadcrumbMap: Record<string, { name: string; item: string }[]> = {
@@ -157,7 +90,7 @@ export default function StructuredData() {
       "@context": "https://schema.org",
       "@type": "Service",
       "name": "Boiler Repair & Servicing Liverpool",
-      "provider": { "@type": "LocalBusiness", "name": "PJS Plumbing & Heating Services", "url": "https://liverpoolsplumber.co.uk" },
+      "provider": BUSINESS,
       "areaServed": [
         { "@type": "City", "name": "Liverpool" },
         { "@type": "City", "name": "Knowsley" },
@@ -169,7 +102,7 @@ export default function StructuredData() {
       "@context": "https://schema.org",
       "@type": "Service",
       "name": "Emergency Plumber Liverpool",
-      "provider": { "@type": "LocalBusiness", "name": "PJS Plumbing & Heating Services", "url": "https://liverpoolsplumber.co.uk" },
+      "provider": BUSINESS,
       "areaServed": [
         { "@type": "City", "name": "Liverpool" },
         { "@type": "City", "name": "Knowsley" },
@@ -181,7 +114,7 @@ export default function StructuredData() {
       "@context": "https://schema.org",
       "@type": "Service",
       "name": "Emergency Plumber Huyton",
-      "provider": { "@type": "LocalBusiness", "name": "PJS Plumbing & Heating Services", "url": "https://liverpoolsplumber.co.uk" },
+      "provider": BUSINESS,
       "areaServed": [
         { "@type": "City", "name": "Huyton" },
         { "@type": "City", "name": "Knowsley" },
@@ -193,7 +126,7 @@ export default function StructuredData() {
       "@context": "https://schema.org",
       "@type": "Service",
       "name": "Emergency Plumber Prescot",
-      "provider": { "@type": "LocalBusiness", "name": "PJS Plumbing & Heating Services", "url": "https://liverpoolsplumber.co.uk" },
+      "provider": BUSINESS,
       "areaServed": [
         { "@type": "City", "name": "Prescot" },
         { "@type": "City", "name": "Rainhill" },
@@ -207,7 +140,7 @@ export default function StructuredData() {
       "@context": "https://schema.org",
       "@type": "Service",
       "name": "Boiler Repair Knowsley",
-      "provider": { "@type": "LocalBusiness", "name": "PJS Plumbing & Heating Services", "url": "https://liverpoolsplumber.co.uk" },
+      "provider": BUSINESS,
       "areaServed": [
         { "@type": "City", "name": "Knowsley" },
         { "@type": "City", "name": "Huyton" },
@@ -222,7 +155,7 @@ export default function StructuredData() {
       "@context": "https://schema.org",
       "@type": "Service",
       "name": "Boiler Repair Huyton",
-      "provider": { "@type": "LocalBusiness", "name": "PJS Plumbing & Heating Services", "url": "https://liverpoolsplumber.co.uk" },
+      "provider": BUSINESS,
       "areaServed": [
         { "@type": "City", "name": "Huyton" },
         { "@type": "City", "name": "Knowsley" },
@@ -234,7 +167,7 @@ export default function StructuredData() {
       "@context": "https://schema.org",
       "@type": "Service",
       "name": "Central Heating Installation & Repair Liverpool",
-      "provider": { "@type": "LocalBusiness", "name": "PJS Plumbing & Heating Services", "url": "https://liverpoolsplumber.co.uk" },
+      "provider": BUSINESS,
       "areaServed": [
         { "@type": "City", "name": "Liverpool" },
         { "@type": "City", "name": "Knowsley" },
@@ -246,7 +179,7 @@ export default function StructuredData() {
       "@context": "https://schema.org",
       "@type": "Service",
       "name": "Plumbing Services Liverpool",
-      "provider": { "@type": "LocalBusiness", "name": "PJS Plumbing & Heating Services", "url": "https://liverpoolsplumber.co.uk" },
+      "provider": BUSINESS,
       "areaServed": [
         { "@type": "City", "name": "Liverpool" },
         { "@type": "City", "name": "Knowsley" },
@@ -258,7 +191,7 @@ export default function StructuredData() {
       "@context": "https://schema.org",
       "@type": "Service",
       "name": "Gas Safety Certificate Liverpool",
-      "provider": { "@type": "LocalBusiness", "name": "PJS Plumbing & Heating Services", "url": "https://liverpoolsplumber.co.uk" },
+      "provider": BUSINESS,
       "areaServed": [
         { "@type": "City", "name": "Liverpool" },
         { "@type": "City", "name": "Knowsley" },

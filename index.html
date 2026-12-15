@@ -68,36 +68,107 @@
   <!-- Canonical -->
   <link rel="canonical" href="https://liverpoolsplumber.co.uk/" />
 
-  <!-- LocalBusiness Schema -->
+  <!-- LocalBusiness Schema: one entity, same @id and details as every static page -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Plumber",
-    "name": "PJS Plumbing & Heating Services",
-    "founder": "Paul Scott",
-    "telephone": "0151 440 2614",
+    "@type": [
+      "Plumber",
+      "HVACBusiness"
+    ],
+    "@id": "https://liverpoolsplumber.co.uk/#business",
+    "name": "PJS Plumbing and Heating Services",
+    "url": "https://liverpoolsplumber.co.uk/",
+    "telephone": "+441514402614",
     "address": {
       "@type": "PostalAddress",
       "streetAddress": "48 Archway Rd",
-      "addressLocality": "Knowsley",
+      "addressLocality": "Huyton",
       "addressRegion": "Merseyside",
       "postalCode": "L36 9XE",
       "addressCountry": "GB"
     },
-    "areaServed": ["Liverpool", "Knowsley", "Merseyside", "Huyton", "Prescot", "St Helens"],
-    "hasCredential": "Gas Safe Registered",
-    "url": "https://liverpoolsplumber.co.uk",
-    "image": "https://liverpoolsplumber.co.uk/images/owner/plumbing-service-van-branding-residential-driveway.webp",
+    "description": "Gas Safe plumber and heating engineer based in Huyton, covering Knowsley and east Liverpool. Emergency plumbing, boiler repair, servicing and installation, gas safety certificates, central heating, radiators, power flushing and blocked drains, all quoted and fitted by Paul Scott himself, 40 years on the tools.",
+    "image": "https://liverpoolsplumber.co.uk/img/owner/van.webp",
+    "logo": "https://liverpoolsplumber.co.uk/img/logo-pjs.webp",
     "priceRange": "££",
-    "openingHoursSpecification": {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
-      "opens": "07:00",
-      "closes": "20:00"
+    "founder": {
+      "@type": "Person",
+      "name": "Paul Jason Scott"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 53.4118,
+      "longitude": -2.8404
+    },
+    "areaServed": [
+      {
+        "@type": "Place",
+        "name": "Huyton"
+      },
+      {
+        "@type": "Place",
+        "name": "Knowsley"
+      },
+      {
+        "@type": "Place",
+        "name": "Prescot"
+      },
+      {
+        "@type": "Place",
+        "name": "Whiston"
+      },
+      {
+        "@type": "Place",
+        "name": "Rainhill"
+      },
+      {
+        "@type": "Place",
+        "name": "Roby"
+      },
+      {
+        "@type": "Place",
+        "name": "Halewood"
+      },
+      {
+        "@type": "Place",
+        "name": "Kirkby"
+      },
+      {
+        "@type": "Place",
+        "name": "Childwall"
+      },
+      {
+        "@type": "Place",
+        "name": "Garston"
+      },
+      {
+        "@type": "Place",
+        "name": "Speke"
+      },
+      {
+        "@type": "Place",
+        "name": "Woolton"
+      },
+      {
+        "@type": "Place",
+        "name": "Aintree"
+      },
+      {
+        "@type": "Place",
+        "name": "Liverpool"
+      }
+    ],
+    "hasCredential": {
+      "@type": "EducationalOccupationalCredential",
+      "credentialCategory": "Gas Safe Register",
+      "identifier": "221708",
+      "url": "https://www.gassaferegister.co.uk/checkbusiness?bid=HLlbZxceM%252fmirePRUTS9Cw%253d%253d&cp=X4%252f9g6W4dHiAXQ6u1cr%252bRul1hBObcEL30E%252bYedIZhds%253d"
     },
     "sameAs": [
-      "https://www.facebook.com/TheHuytonPlumber/",
-      "https://www.instagram.com/paulyplumb1969"
+      "https://www.facebook.com/TheHuytonPlumber",
+      "https://www.instagram.com/paulyplumb1969",
+      "https://www.google.com/maps/place/?q=place_id:ChIJQXOVYKcfe0gRg3iUiHthno4"
     ]
   }
   </script>

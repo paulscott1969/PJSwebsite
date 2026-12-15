@@ -41,45 +41,6 @@ const faqSchema = {
   ]
 };
 
-const localBusinessSchema = {
-  "@context": "https://schema.org",
-  "@type": "PlumbingBusiness",
-  "name": "PJS Plumbing & Heating Services",
-  "telephone": "0151 440 2614",
-  "url": "https://liverpoolsplumber.co.uk",
-  "areaServed": [
-    { "@type": "City", "name": "Huyton" },
-    { "@type": "City", "name": "Liverpool" },
-    { "@type": "City", "name": "Knowsley" }
-  ],
-  "hasCredential": {
-    "@type": "EducationalOccupationalCredential",
-    "name": "Gas Safe Registration",
-    "credentialCategory": "Professional Certification",
-    "recognizedBy": {
-      "@type": "Organization",
-      "name": "Gas Safe Register",
-      "url": "https://www.gassaferegister.co.uk/"
-    },
-    "identifier": "221708"
-  },
-  "knowsAbout": [
-    "Emergency Plumbing",
-    "Boiler Repair",
-    "Boiler Servicing",
-    "Central Heating",
-    "Gas Safety Certificates",
-    "General Plumbing"
-  ],
-  "address": {
-    "@type": "PostalAddress",
-    "addressLocality": "Liverpool",
-    "addressRegion": "Merseyside",
-    "postalCode": "L36 9XE",
-    "addressCountry": "GB"
-  }
-};
-
 const emergencyTypes = [
   { title: 'Burst pipes', desc: "A burst pipe in a Huyton semi can dump hundreds of litres of water in minutes. Turn off your stopcock and ring Paul straight away." },
   { title: 'Severe leaks', desc: "Water going somewhere it shouldn't — through a ceiling, down a wall, or pooling on the floor. That needs sorting immediately." },
@@ -103,10 +64,6 @@ export default function EmergencyPlumberHuyton() {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema) }}
       />
 
       {/* Hero */}

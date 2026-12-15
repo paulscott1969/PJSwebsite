@@ -41,45 +41,6 @@ const faqSchema = {
   ]
 };
 
-const localBusinessSchema = {
-  "@context": "https://schema.org",
-  "@type": "PlumbingBusiness",
-  "name": "PJS Plumbing & Heating Services",
-  "telephone": "0151 440 2614",
-  "url": "https://liverpoolsplumber.co.uk",
-  "areaServed": [
-    { "@type": "City", "name": "Huyton" },
-    { "@type": "City", "name": "Knowsley" },
-    { "@type": "City", "name": "Liverpool" }
-  ],
-  "hasCredential": {
-    "@type": "EducationalOccupationalCredential",
-    "name": "Gas Safe Registration",
-    "credentialCategory": "Professional Certification",
-    "recognizedBy": {
-      "@type": "Organization",
-      "name": "Gas Safe Register",
-      "url": "https://www.gassaferegister.co.uk/"
-    },
-    "identifier": "221708"
-  },
-  "knowsAbout": [
-    "Boiler Repair",
-    "Boiler Servicing",
-    "Emergency Plumbing",
-    "Central Heating",
-    "Gas Safety Certificates",
-    "General Plumbing"
-  ],
-  "address": {
-    "@type": "PostalAddress",
-    "addressLocality": "Liverpool",
-    "addressRegion": "Merseyside",
-    "postalCode": "L36 9XE",
-    "addressCountry": "GB"
-  }
-};
-
 const commonFaults = [
   { title: 'Boiler not firing up', desc: "Could be the ignition, thermostat, pilot light, or gas pressure. Paul runs through the likely causes and finds the problem fast." },
   { title: 'No hot water but heating works', desc: "Classic diverter valve fault on a combi boiler — fairly common and usually fixable same-day." },
@@ -112,10 +73,6 @@ export default function BoilerRepairHuyton() {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema) }}
       />
 
       {/* Hero */}
