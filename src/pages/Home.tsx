@@ -20,7 +20,7 @@ export default function Home() {
   return (
     <>
       <SEO
-        title="Plumber Liverpool | Gas Safe Heating Engineer Knowsley | PJS Plumbing &amp; Heating"
+        title="Plumber Liverpool &amp; Huyton | Gas Safe, 40 Years on the Tools"
         description="Liverpool plumber and Gas Safe heating engineer. Boiler repairs, installations and emergency callouts across Merseyside. Call Paul Scott today."
         keywords="emergency plumber liverpool, plumber knowsley, boiler repair liverpool, local plumber liverpool, gas safe engineer"
         canonical="https://liverpoolsplumber.co.uk/"
@@ -50,7 +50,7 @@ export default function Home() {
                 transition={{ delay: 0.1 }}
                 className="will-change-transform mb-6 text-4xl font-black leading-[1.1] tracking-tight sm:text-5xl lg:text-6xl"
               >
-                Paul Scott — Your Liverpool Plumber &amp; Gas Safe Engineer
+                Paul Scott, your Liverpool plumber and Gas Safe engineer
               </motion.h1>
               <motion.p
                 initial={{ opacity: 0, y: 20 }}
