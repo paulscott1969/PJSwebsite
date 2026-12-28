@@ -10,18 +10,11 @@ const Services = lazy(() => import('./pages/Services'));
 const ServiceAreas = lazy(() => import('./pages/ServiceAreas'));
 const Contact = lazy(() => import('./pages/Contact'));
 const FAQ = lazy(() => import('./pages/FAQ'));
-const BoilerRepairServicing = lazy(() => import('./pages/BoilerRepairServicing'));
-const EmergencyPlumberLiverpool = lazy(() => import('./pages/EmergencyPlumberLiverpool'));
-const GasSafetyCertificateLiverpool = lazy(() => import('./pages/GasSafetyCertificateLiverpool'));
-const Heating = lazy(() => import('./pages/Heating'));
 const Plumbing = lazy(() => import('./pages/Plumbing'));
 const Gallery = lazy(() => import('./pages/Gallery'));
 const Blog = lazy(() => import('./pages/Blog'));
 const BlogPost = lazy(() => import('./pages/BlogPost'));
-const EmergencyPlumberHuyton = lazy(() => import('./pages/EmergencyPlumberHuyton'));
-const EmergencyPlumberPrescot = lazy(() => import('./pages/EmergencyPlumberPrescot'));
-const BoilerRepairKnowsley = lazy(() => import('./pages/BoilerRepairKnowsley'));
-const BoilerRepairHuyton = lazy(() => import('./pages/BoilerRepairHuyton'));
+const NotFound = lazy(() => import('./pages/NotFound'));
 
 // Simple loading fallback
 const PageLoader = () => (
@@ -30,7 +23,7 @@ const PageLoader = () => (
   </div>
 );
 
-// Everything inside the router. The build renders this for "/" too (src/entry-server.tsx).
+// Everything inside the router. The build renders every page from this too (src/entry-server.tsx).
 export function AppRoutes() {
   return (
     <>
@@ -44,19 +37,12 @@ export function AppRoutes() {
             <Route path="service-areas" element={<ServiceAreas />} />
             <Route path="contact" element={<Contact />} />
             <Route path="faq" element={<FAQ />} />
-            <Route path="boiler-repair-servicing" element={<BoilerRepairServicing />} />
-            <Route path="emergency-plumber-liverpool" element={<EmergencyPlumberLiverpool />} />
-            <Route path="gas-safety-certificate-liverpool" element={<GasSafetyCertificateLiverpool />} />
-            <Route path="heating" element={<Heating />} />
             <Route path="plumbing" element={<Plumbing />} />
             <Route path="gallery" element={<Gallery />} />
             <Route path="blog" element={<Blog />} />
             {/* Single dynamic route handles all blog posts via /blogs/:slug.md */}
             <Route path="blog/:slug" element={<BlogPost />} />
-            <Route path="emergency-plumber-huyton" element={<EmergencyPlumberHuyton />} />
-            <Route path="emergency-plumber-prescot" element={<EmergencyPlumberPrescot />} />
-            <Route path="boiler-repair-knowsley" element={<BoilerRepairKnowsley />} />
-            <Route path="boiler-repair-huyton" element={<BoilerRepairHuyton />} />
+            <Route path="*" element={<NotFound />} />
           </Route>
         </Routes>
       </Suspense>

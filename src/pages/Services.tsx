@@ -1,6 +1,6 @@
 import React from 'react';
 import { Phone, CheckCircle2, Flame, Droplets, Thermometer, Wrench, ShieldCheck, MapPin } from 'lucide-react';
-import { Link } from 'react-router-dom';
+import SiteLink from '@/components/SiteLink';
 import SEO from '@/components/SEO';
 import QuoteForm from '@/components/QuoteForm';
 
@@ -12,7 +12,7 @@ const servicesList = [
     accentColor: 'bg-blue-600',
     cardBg: 'bg-blue-50',
     title: 'Boiler Repair & Servicing',
-    path: '/boiler-repair-servicing',
+    path: '/boiler-repair-liverpool',
     desc: 'Boiler broken or making a noise it shouldn\'t? Paul diagnoses and repairs all makes across Liverpool. Annual servicing also available — the best way to avoid a mid-winter breakdown.',
     features: ['All makes and models', 'Same-day repair where possible', 'Annual servicing', 'Gas Safe certified work'],
     quote: '"Great service from Paul when servicing my boiler. Quick to respond and quick to get it sorted." Ashley Mcgaw, Google review',
@@ -36,7 +36,7 @@ const servicesList = [
     accentColor: 'bg-orange-600',
     cardBg: 'bg-orange-50',
     title: 'Central Heating',
-    path: '/heating',
+    path: '/central-heating-liverpool',
     desc: 'Cold radiators, noisy systems, or a full installation from scratch — Paul handles the lot. Powerflushing, pump repairs, radiator changes, smart thermostats.',
     features: ['Full system installation', 'Radiator fitting', 'Powerflushing', 'Smart controls & thermostats'],
     quote: '"Paul helped to get some old radiators working again. We are very happy with the result and the service was excellent." Laura, Google review',
@@ -73,8 +73,8 @@ export default function Services() {
   return (
     <>
       <SEO
-        title="All Plumbing & Heating Services Liverpool | PJS Plumbing"
-        description="Full range of plumbing and heating services across Liverpool and Knowsley. Boiler repair, emergency plumbing, central heating, gas safety certificates and more. Paul Scott — 40 years experience."
+        title="Plumbing, Heating and Gas Services List | PJS Plumbing"
+        description="Everything Paul Scott does in Liverpool and Knowsley, from boiler repairs and heating to taps, toilets and gas safety certificates. Call 0151 440 2614."
         keywords="plumbing services liverpool, boiler repair liverpool, emergency plumber liverpool, central heating liverpool, gas safety certificate liverpool, plumber knowsley"
         canonical="https://liverpoolsplumber.co.uk/services"
       />
@@ -118,12 +118,12 @@ export default function Services() {
                       </div>
                     ))}
                   </div>
-                  <Link
+                  <SiteLink
                     to={service.path}
                     className="mt-8 inline-flex items-center gap-2 font-bold text-blue-600 hover:text-blue-800 transition-colors"
                   >
                     Learn more about {service.title} →
-                  </Link>
+                  </SiteLink>
                 </div>
                 <div className="flex-1">
                   <div className={`rounded-3xl ${service.cardBg} p-12`}>

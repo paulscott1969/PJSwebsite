@@ -1,5 +1,5 @@
 import React from 'react';
-import { Link } from 'react-router-dom';
+import SiteLink from '@/components/SiteLink';
 import { ShieldCheck, Phone, MapPin, Facebook, Instagram } from 'lucide-react';
 
 export default function Footer() {
@@ -11,10 +11,10 @@ export default function Footer() {
         <div className="grid gap-12 md:grid-cols-2 lg:grid-cols-4">
           {/* Brand */}
           <div className="space-y-6">
-            <Link to="/" className="flex flex-col">
+            <SiteLink to="/" className="flex flex-col">
               <span className="text-2xl font-black tracking-tighter text-white">PJS PLUMBING</span>
               <span className="text-[10px] font-bold uppercase tracking-[0.2em] text-blue-400">&amp; Heating Services</span>
-            </Link>
+            </SiteLink>
             <p className="text-sm leading-relaxed">
               I've been fixing pipes and boilers across Liverpool for 40 years. No call centres, no hidden fees—just a proper job from a local engineer who knows his stuff.
             </p>
@@ -54,12 +54,12 @@ export default function Footer() {
           <div>
             <h4 className="mb-6 text-sm font-bold uppercase tracking-widest text-white">Links</h4>
             <ul className="space-y-4 text-sm">
-              <li><Link to="/about" className="hover:text-white transition-colors">About Paul</Link></li>
-              <li><Link to="/services" className="hover:text-white transition-colors">What I do</Link></li>
-              <li><Link to="/service-areas" className="hover:text-white transition-colors">Where I work</Link></li>
-              <li><Link to="/blog" className="hover:text-white transition-colors">Blog</Link></li>
-              <li><Link to="/faq" className="hover:text-white transition-colors">Common Questions</Link></li>
-              <li><Link to="/contact" className="hover:text-white transition-colors">Get a Quote</Link></li>
+              <li><SiteLink to="/about" className="hover:text-white transition-colors">About Paul</SiteLink></li>
+              <li><SiteLink to="/services" className="hover:text-white transition-colors">What I do</SiteLink></li>
+              <li><SiteLink to="/service-areas" className="hover:text-white transition-colors">Where I work</SiteLink></li>
+              <li><SiteLink to="/blog" className="hover:text-white transition-colors">Blog</SiteLink></li>
+              <li><SiteLink to="/faq" className="hover:text-white transition-colors">Common Questions</SiteLink></li>
+              <li><SiteLink to="/contact" className="hover:text-white transition-colors">Get a Quote</SiteLink></li>
             </ul>
           </div>
 
@@ -67,16 +67,16 @@ export default function Footer() {
           <div>
             <h4 className="mb-6 text-sm font-bold uppercase tracking-widest text-white">Services</h4>
             <ul className="space-y-4 text-sm">
-              <li><Link to="/boiler-repair-servicing" className="hover:text-white transition-colors">Boiler Repair &amp; Servicing</Link></li>
-              <li><Link to="/emergency-plumber-liverpool" className="hover:text-white transition-colors">Emergency Plumber Liverpool</Link></li>
-              <li><Link to="/emergency-plumber-huyton" className="hover:text-white transition-colors">Emergency Plumber Huyton</Link></li>
-              <li><Link to="/emergency-plumber-prescot" className="hover:text-white transition-colors">Emergency Plumber Prescot</Link></li>
-              <li><Link to="/boiler-repair-knowsley" className="hover:text-white transition-colors">Boiler Repair Knowsley</Link></li>
-              <li><Link to="/boiler-repair-huyton" className="hover:text-white transition-colors">Boiler Repair Huyton</Link></li>
-              <li><Link to="/heating" className="hover:text-white transition-colors">Central Heating</Link></li>
-              <li><Link to="/plumbing" className="hover:text-white transition-colors">General Plumbing</Link></li>
-              <li><Link to="/gas-safety-certificate-liverpool" className="hover:text-white transition-colors">Gas Safety Certificates</Link></li>
-              <li><Link to="/services" className="hover:text-white transition-colors">All Services</Link></li>
+              <li><SiteLink to="/boiler-repair-liverpool" className="hover:text-white transition-colors">Boiler Repair &amp; Servicing</SiteLink></li>
+              <li><SiteLink to="/emergency-plumber-liverpool" className="hover:text-white transition-colors">Emergency Plumber Liverpool</SiteLink></li>
+              <li><SiteLink to="/emergency-plumber-huyton" className="hover:text-white transition-colors">Emergency Plumber Huyton</SiteLink></li>
+              <li><SiteLink to="/emergency-plumber-prescot" className="hover:text-white transition-colors">Emergency Plumber Prescot</SiteLink></li>
+              <li><SiteLink to="/boiler-repair-knowsley" className="hover:text-white transition-colors">Boiler Repair Knowsley</SiteLink></li>
+              <li><SiteLink to="/boiler-repair-huyton" className="hover:text-white transition-colors">Boiler Repair Huyton</SiteLink></li>
+              <li><SiteLink to="/central-heating-liverpool" className="hover:text-white transition-colors">Central Heating</SiteLink></li>
+              <li><SiteLink to="/plumbing" className="hover:text-white transition-colors">General Plumbing</SiteLink></li>
+              <li><SiteLink to="/gas-safety-certificate-liverpool" className="hover:text-white transition-colors">Gas Safety Certificates</SiteLink></li>
+              <li><SiteLink to="/services" className="hover:text-white transition-colors">All Services</SiteLink></li>
             </ul>
           </div>
 

@@ -65,8 +65,8 @@ export default function Gallery() {
   return (
     <>
       <SEO 
-        title="Plumbing & Heating Work Gallery | Liverpool & Knowsley | PJS Plumbing"
-        description="Photos of Paul's plumbing and heating work across Liverpool and Knowsley — boiler installations, pipe repairs and more. Every job done by Paul personally."
+        title="Photos of Plumbing and Heating Work | PJS Plumbing"
+        description="See Paul Scott's own work in Liverpool and Knowsley: boilers fitted, leaks traced, pipework replaced and gas hobs installed. Photos from real jobs."
         keywords="plumbing gallery liverpool, boiler installation photos, plumbing work knowsley, heating engineer photos merseyside"
         canonical="https://liverpoolsplumber.co.uk/gallery"
       />

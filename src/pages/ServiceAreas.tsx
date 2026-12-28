@@ -1,6 +1,6 @@
 import React from 'react';
 import { MapPin, Phone, CheckCircle2, ArrowRight } from 'lucide-react';
-import { Link } from 'react-router-dom';
+import SiteLink from '@/components/SiteLink';
 import SEO from '@/components/SEO';
 import { imgAttrs } from '@/lib/imageMeta';
 import QuoteForm from '@/components/QuoteForm';
@@ -13,7 +13,7 @@ export default function ServiceAreas() {
       keywords: ['City Centre', 'Anfield', 'Everton', 'Aigburth', 'Speke', 'Walton'],
       links: [
         { title: 'Emergency Plumber in Liverpool', path: '/emergency-plumber-liverpool' },
-        { title: 'Boiler Repair & Servicing', path: '/boiler-repair-servicing' }
+        { title: 'Boiler Repair & Servicing', path: '/boiler-repair-liverpool' }
       ]
     },
     {
@@ -48,8 +48,8 @@ export default function ServiceAreas() {
   return (
     <>
       <SEO 
-        title="Areas Covered | Liverpool & Knowsley Plumber & Heating Engineer"
-        description="Paul Scott (PJS Plumbing) covers the whole of Liverpool and Knowsley — Huyton, Prescot, Whiston, Kirkby, Halewood and more. Local plumber, 40 years experience, Gas Safe registered."
+        title="Areas We Cover in Liverpool and Knowsley | PJS Plumbing"
+        description="See where Paul Scott works, from Huyton, Prescot, Whiston and Kirkby to Halewood, Speke and Liverpool city centre. Not sure? Call 0151 440 2614."
         keywords="plumber liverpool, plumber knowsley, plumber huyton, plumber prescot, heating engineer merseyside, local plumbing services merseyside"
         canonical="https://liverpoolsplumber.co.uk/service-areas"
       />
@@ -102,13 +102,13 @@ export default function ServiceAreas() {
                 <div className="mb-8 flex flex-col gap-3">
                   <h3 className="text-sm font-bold uppercase tracking-widest text-gray-400">Local Services:</h3>
                   {area.links.map((link, j) => (
-                    <Link 
+                    <SiteLink 
                       key={j} 
                       to={link.path}
                       className="inline-flex items-center gap-2 font-bold text-blue-600 hover:text-blue-800 transition-colors"
                     >
                       {link.title} <ArrowRight className="h-4 w-4" />
-                    </Link>
+                    </SiteLink>
                   ))}
                 </div>
 

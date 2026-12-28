@@ -9,8 +9,8 @@ export default function About() {
   return (
     <>
       <SEO
-        title="About Paul Scott | Local Plumber Liverpool & Knowsley — 40 Years Experience"
-        description="Meet Paul Scott, owner of PJS Plumbing & Heating. He's been a Gas Safe registered plumber across Liverpool and Knowsley for 40 years — proper trade, honest pricing, no call centres."
+        title="About Paul Scott, 40 Years on the Tools | PJS Plumbing"
+        description="Meet Paul Scott, the plumber and Gas Safe engineer behind PJS in Huyton. Apprentice trained, 40 years on the tools, and he answers the phone himself."
         keywords="about pjs plumbing, paul scott plumber liverpool, gas safe engineer liverpool, experienced plumber knowsley, local plumber merseyside"
         canonical="https://liverpoolsplumber.co.uk/about"
       />

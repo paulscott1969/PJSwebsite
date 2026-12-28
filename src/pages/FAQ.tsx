@@ -1,13 +1,13 @@
 import React from 'react';
 import { Plus, Minus, Phone, HelpCircle } from 'lucide-react';
-import { motion, AnimatePresence } from 'motion/react';
+import { motion } from 'motion/react';
 import SEO from '@/components/SEO';
 import QuoteForm from '@/components/QuoteForm';
 
 const faqs = [
   {
     question: "How fast can you get here if I've got an emergency?",
-    answer: "If it's a burst pipe or something serious, I'll do my best to get to you within the hour. I'm based locally, so I can usually get across Liverpool or Knowsley pretty quick. Just give me a bell on 0151 440 2614 and I'll let you know how far away I am."
+    answer: "If it's a burst pipe or something serious, I'll get to you as quickly as I can. I'm based in Huyton. Just give me a bell on 0151 440 2614 and I'll let you know how far away I am."
   },
   {
     question: "Are you actually Gas Safe registered?",
@@ -31,7 +31,7 @@ const faqs = [
   },
   {
     question: "Can I call you at night if a pipe bursts?",
-    answer: "Yes, that's what the emergency service is for. If your house is flooding at 3am, don't wait—call me. I'd rather get it sorted before it ruins your carpets."
+    answer: "Yes, ring me. Turn the water off at the stop tap first, then call 0151 440 2614 and I'll tell you straight how soon I can come out."
   },
   {
     question: "Do you fit new boilers as well?",
@@ -46,25 +46,22 @@ function FAQItem({ question, answer }: { question: string, answer: string }) {
     <div className="border-b border-gray-100">
       <button
         onClick={() => setIsOpen(!isOpen)}
+        aria-expanded={isOpen}
         className="flex w-full items-center justify-between py-6 text-left transition-colors hover:text-blue-600"
       >
         <span className="text-lg font-bold text-gray-900">{question}</span>
         {isOpen ? <Minus className="h-5 w-5 shrink-0" /> : <Plus className="h-5 w-5 shrink-0" />}
       </button>
-      <AnimatePresence>
-        {isOpen && (
-          <motion.div
-            initial={{ height: 0, opacity: 0 }}
-            animate={{ height: 'auto', opacity: 1 }}
-            exit={{ height: 0, opacity: 0 }}
-            className="overflow-hidden"
-          >
-            <p className="pb-6 text-gray-600 leading-relaxed">
-              {answer}
-            </p>
-          </motion.div>
-        )}
-      </AnimatePresence>
+      {/* Always in the page so Google can read it; folded until tapped */}
+      <motion.div
+        initial={false}
+        animate={isOpen ? { height: 'auto', opacity: 1, visibility: 'visible' } : { height: 0, opacity: 0, transitionEnd: { visibility: 'hidden' } }}
+        className="overflow-hidden"
+      >
+        <p className="pb-6 text-gray-600 leading-relaxed">
+          {answer}
+        </p>
+      </motion.div>
     </div>
   );
 }
@@ -73,10 +70,24 @@ export default function FAQ() {
   return (
     <>
       <SEO 
-        title="Plumbing & Heating FAQs | Liverpool & Knowsley Homeowners"
-        description="Honest answers to common plumbing and heating questions from Liverpool and Knowsley homeowners. Expert advice from Paul Scott — Gas Safe registered engineer with 40 years experience."
+        title="Plumbing and Heating Questions Answered | PJS Plumbing"
+        description="What will it cost? Will there be a mess? Is he Gas Safe? Paul Scott answers what people in Liverpool and Knowsley ask before they book him."
         keywords="plumbing faq liverpool, heating advice liverpool, boiler maintenance tips, gas safe engineer faq, plumber knowsley"
         canonical="https://liverpoolsplumber.co.uk/faq"
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            '@context': 'https://schema.org',
+            '@type': 'FAQPage',
+            mainEntity: faqs.map((f) => ({
+              '@type': 'Question',
+              name: f.question,
+              acceptedAnswer: { '@type': 'Answer', text: f.answer },
+            })),
+          }),
+        }}
       />
 
       {/* Hero */}

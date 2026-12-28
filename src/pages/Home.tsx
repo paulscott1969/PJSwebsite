@@ -216,7 +216,7 @@ export default function Home() {
             {[
               { icon: Droplets, title: 'Emergency Repairs', desc: "Burst pipes, leaks, or blockages — I'll get to you fast.", link: '/emergency-plumber-liverpool' },
               { icon: Flame, title: 'Boiler Work', desc: 'Servicing, repairs, or fitting a brand new energy-saver.', link: '/boiler-repair-liverpool' },
-              { icon: Thermometer, title: 'Heating Systems', desc: "Cold radiators or noisy pumps? I'll get your house warm again.", link: '/heating' },
+              { icon: Thermometer, title: 'Heating Systems', desc: "Cold radiators or noisy pumps? I'll get your house warm again.", link: '/central-heating-liverpool' },
               { icon: Wrench, title: 'General Plumbing', desc: 'Taps, toilets, showers — all the bits and bobs.', link: '/plumbing' },
             ].map((service, i) => (
               <motion.div
