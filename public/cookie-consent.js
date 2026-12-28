@@ -30,7 +30,9 @@
         '#pjs-cookie p{margin:0}#pjs-cookie a{color:#1d4ed8;text-decoration:underline}' +
         '#pjs-cookie .pjs-cookie-row{display:flex;gap:10px;margin-top:12px}' +
         '#pjs-cookie button{flex:1;min-height:44px;border-radius:999px;font-size:15px;font-weight:700;cursor:pointer;border:2px solid #1d4ed8}' +
-        '#pjs-cookie .pjs-accept{background:#1d4ed8;color:#fff}#pjs-cookie .pjs-reject{background:#fff;color:#1d4ed8}';
+        '#pjs-cookie .pjs-accept{background:#1d4ed8;color:#fff}#pjs-cookie .pjs-reject{background:#fff;color:#1d4ed8}' +
+        /* Phones: smaller, and sits above the call button so people can always ring Paul */
+        '@media (max-width:639px){#pjs-cookie{bottom:calc(92px + env(safe-area-inset-bottom));padding:12px 14px;font-size:13px;line-height:1.4}#pjs-cookie .pjs-cookie-row{margin-top:8px}}';
       document.head.appendChild(s);
     }
     var d = document.createElement('div');
@@ -38,7 +40,7 @@
     d.setAttribute('role', 'region');
     d.setAttribute('aria-label', 'Cookie notice');
     d.innerHTML =
-      '<p>We would like to use Google Analytics cookies to see how people use this website. They only go on if you say yes. ' +
+      '<p>Can we use Google Analytics cookies to see how people use this website? They only go on if you say yes. ' +
       '<a href="/privacy-policy">Privacy policy</a></p>' +
       '<div class="pjs-cookie-row"><button type="button" class="pjs-reject">Reject</button><button type="button" class="pjs-accept">Accept</button></div>';
     document.body.appendChild(d);
