@@ -36,7 +36,7 @@ const faqSchema = {
       "name": "How quickly can you come out for a plumbing emergency?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Paul offers a 24/7 emergency service for urgent plumbing problems across Liverpool and Knowsley. For non-emergencies, he'll find a time that suits you — usually within a few days."
+        "text": "Paul comes out for urgent plumbing problems across Liverpool and Knowsley. For non-emergencies, he'll find a time that suits you — usually within a few days."
       }
     }
   ]
@@ -207,7 +207,7 @@ export default function Plumbing() {
               <AlertTriangle className="mb-4 h-10 w-10" />
               <h3 className="mb-4 text-2xl font-black">Urgent plumbing problem?</h3>
               <p className="mb-6 text-red-100 leading-relaxed">
-                Burst pipe, serious leak, no water — Paul operates a 24/7 emergency service across Liverpool and Knowsley. Don't wait until Monday.
+                Burst pipe, serious leak, no water — Paul comes out to emergencies across Liverpool and Knowsley. Don't wait until Monday.
               </p>
               <a
                 href="tel:01514402614"

@@ -3,7 +3,7 @@ import react from '@vitejs/plugin-react';
 import path from 'path';
 import {defineConfig, loadEnv} from 'vite';
 
-export default defineConfig(({mode}) => {
+export default defineConfig(({mode, isSsrBuild}) => {
   const env = loadEnv(mode, '.', '');
   return {
     plugins: [react(), tailwindcss()],
@@ -12,7 +12,8 @@ export default defineConfig(({mode}) => {
         '@': path.resolve(__dirname, './src'),
       },
     },
-    build: {
+    // The second (ssr) pass only feeds scripts/prerender.mjs
+    build: isSsrBuild ? {copyPublicDir: false} : {
       rollupOptions: {
         output: {
           manualChunks: {

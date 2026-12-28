@@ -15,7 +15,8 @@
 /baxi-boiler-liverpool   /baxi-boiler-liverpool.html   200
 /blocked-drains-liverpool   /blocked-drains-liverpool.html   200
 /blocked-toilet-emergency-liverpool   /blocked-toilet-emergency-liverpool.html   200
-/boiler-grants-liverpool   /boiler-grants-liverpool.html   200
+/boiler-grants-liverpool        /new-boiler-liverpool   301
+/boiler-grants-liverpool.html   /new-boiler-liverpool   301
 /boiler-installation-liverpool   /boiler-installation-liverpool.html   200
 /boiler-keeps-turning-off   /boiler-keeps-turning-off.html   200
 /boiler-losing-pressure   /boiler-losing-pressure.html   200
@@ -32,7 +33,8 @@
 /emergency-gas-engineer-liverpool   /emergency-gas-engineer-liverpool.html   200
 /finance-options   /finance-options.html   200
 /gas-engineer-liverpool   /gas-engineer-liverpool.html   200
-/glow-worm-boiler-liverpool   /glow-worm-boiler-liverpool.html   200
+/glow-worm-boiler-liverpool        /boilers-we-install-liverpool   301
+/glow-worm-boiler-liverpool.html   /boilers-we-install-liverpool   301
 /how-does-a-combi-boiler-work   /how-does-a-combi-boiler-work.html   200
 /how-to-balance-radiators   /how-to-balance-radiators.html   200
 /ideal-boiler-liverpool   /ideal-boiler-liverpool.html   200
@@ -41,6 +43,7 @@
 /leak-detection-repair-liverpool   /leak-detection-repair-liverpool.html   200
 /new-boiler-cost-liverpool   /new-boiler-cost-liverpool.html   200
 /new-boiler-liverpool   /new-boiler-liverpool.html   200
+/new-boiler-huyton   /new-boiler-huyton.html   200
 /no-hot-water-liverpool   /no-hot-water-liverpool.html   200
 /plumber-halewood   /plumber-halewood.html   200
 /plumber-huyton   /plumber-huyton.html   200
@@ -72,4 +75,4 @@
 /privacy-policy   /privacy-policy.html   200
 
 # SPA catch-all (existing) — MUST remain last
-/* /index.html 200
+/* /app.html 200

@@ -30,9 +30,10 @@ const PageLoader = () => (
   </div>
 );
 
-export default function App() {
+// Everything inside the router. The build renders this for "/" too (src/entry-server.tsx).
+export function AppRoutes() {
   return (
-    <BrowserRouter>
+    <>
       <StructuredData />
       <Suspense fallback={<PageLoader />}>
         <Routes>
@@ -59,6 +60,14 @@ export default function App() {
           </Route>
         </Routes>
       </Suspense>
+    </>
+  );
+}
+
+export default function App() {
+  return (
+    <BrowserRouter>
+      <AppRoutes />
     </BrowserRouter>
   );
 }

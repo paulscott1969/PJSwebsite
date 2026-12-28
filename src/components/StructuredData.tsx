@@ -107,7 +107,7 @@ export default function StructuredData() {
         { "@type": "City", "name": "Liverpool" },
         { "@type": "City", "name": "Knowsley" },
       ],
-      "description": "24/7 emergency plumbing service across Liverpool and Knowsley. Burst pipes, leaks, flooding — Paul responds fast.",
+      "description": "Emergency plumbing service across Liverpool and Knowsley. Burst pipes, leaks, flooding — Paul responds fast.",
       "url": "https://liverpoolsplumber.co.uk/emergency-plumber-liverpool",
     },
     '/emergency-plumber-huyton': {
@@ -119,7 +119,7 @@ export default function StructuredData() {
         { "@type": "City", "name": "Huyton" },
         { "@type": "City", "name": "Knowsley" },
       ],
-      "description": "24/7 emergency plumbing in Huyton and Knowsley. Burst pipes, leaks, flooding. Gas Safe registered, fast local response.",
+      "description": "Emergency plumbing in Huyton and Knowsley. Burst pipes, leaks, flooding. Gas Safe registered, fast local response.",
       "url": "https://liverpoolsplumber.co.uk/emergency-plumber-huyton",
     },
     '/emergency-plumber-prescot': {
@@ -133,7 +133,7 @@ export default function StructuredData() {
         { "@type": "City", "name": "Whiston" },
         { "@type": "City", "name": "Knowsley" },
       ],
-      "description": "24/7 emergency plumbing in Prescot, Rainhill, Whiston and Knowsley. Gas Safe registered, fast local response.",
+      "description": "Emergency plumbing in Prescot, Rainhill, Whiston and Knowsley. Gas Safe registered, fast local response.",
       "url": "https://liverpoolsplumber.co.uk/emergency-plumber-prescot",
     },
     '/boiler-repair-knowsley': {
@@ -224,7 +224,7 @@ export default function StructuredData() {
           "name": "Do you do emergency callouts?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. I operate a 24/7 emergency service for burst pipes, major leaks, and gas issues across Liverpool and Knowsley. Call 0151 440 2614 — you'll speak to me directly, not a call centre."
+            "text": "Yes. I come out for burst pipes, major leaks and boiler breakdowns across Liverpool and Knowsley. Call 0151 440 2614 and you'll speak to me directly, not a call centre. If you smell gas, ring the National Gas Emergency Service on 0800 111 999 first."
           }
         },
         {

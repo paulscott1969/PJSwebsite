@@ -51,7 +51,7 @@ export default function Header() {
               <ShieldCheck className="h-3.5 w-3.5 text-blue-300" /> Gas Safe Reg #221708
             </a>
             <span className="flex items-center gap-1.5"><Award className="h-3.5 w-3.5 text-blue-300" /> 40 Years on the Tools</span>
-            <span className="flex items-center gap-1.5"><Clock className="h-3.5 w-3.5 text-blue-300" /> 24/7 Emergency Callouts</span>
+            <span className="flex items-center gap-1.5"><Clock className="h-3.5 w-3.5 text-blue-300" /> Emergency Callouts</span>
           </div>
           <div className="flex gap-4">
             <span>Covering Liverpool &amp; Knowsley</span>

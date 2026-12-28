@@ -88,7 +88,7 @@ export default function Footer() {
                 <Phone className="mt-1 h-4 w-4 text-blue-400" />
                 <div>
                   <a href="tel:01514402614" className="font-bold text-white hover:text-blue-400 transition-colors">0151 440 2614</a>
-                  <p className="text-xs opacity-60">Call me 24/7 for emergencies</p>
+                  <p className="text-xs opacity-60">Ring me direct in an emergency</p>
                 </div>
               </li>
               <li className="flex items-start gap-3">

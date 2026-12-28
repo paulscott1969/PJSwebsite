@@ -5,7 +5,7 @@ category: Boilers
 readTime: 5 min read
 seoTitle: Boiler Repair vs Replacement — How to Decide | PJS Plumbing Liverpool
 seoDescription: Not sure whether to repair or replace your boiler? Liverpool plumber Paul Scott explains the 50% rule, the age × cost formula, and when it's time to let go.
-seoKeywords: boiler repair or replace, boiler replacement liverpool, new boiler cost, boiler repair knowsley, ECO4 boiler grant liverpool, when to replace boiler
+seoKeywords: boiler repair or replace, boiler replacement liverpool, new boiler cost, boiler repair knowsley, when to replace boiler
 canonical: https://liverpoolsplumber.co.uk/blog/boiler-repair-vs-replacement
 ctaHeading: Not sure whether to repair or replace?
 ctaBody: If you're in the Liverpool or Knowsley area and your boiler's playing up, give me a call. I'll give you a straight answer and a fair quote — no pressure, no sales pitch.
@@ -47,12 +47,6 @@ Apart from repeated breakdowns, watch out for these:
 - **Yellow flame:** A healthy boiler burns blue. If the flame is yellow or orange, the gas isn't burning cleanly and you should get it checked immediately — it could be producing carbon monoxide.
 - **Frequent pressure drops:** If you're topping up the pressure every few days, there's a leak somewhere in the system, or the expansion vessel has failed.
 - **Rising gas bills:** If your usage hasn't changed but the bills keep climbing, the boiler's efficiency has dropped off a cliff.
-
-## A quick word on ECO4
-
-If you're on certain benefits or a low income, you might qualify for a free or heavily subsidised boiler replacement through the government's ECO4 scheme. It's not something I handle directly, but I've had customers in Liverpool and Knowsley who've had their entire boiler replaced at no cost through it. It's worth checking your eligibility — you can do it online in a few minutes or ask your energy supplier.
-
-I mention it because a lot of people don't know it exists, and it can completely take the cost question off the table.
 
 ## The bottom line
 

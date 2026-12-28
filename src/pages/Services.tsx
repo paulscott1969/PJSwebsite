@@ -15,7 +15,7 @@ const servicesList = [
     path: '/boiler-repair-servicing',
     desc: 'Boiler broken or making a noise it shouldn\'t? Paul diagnoses and repairs all makes across Liverpool. Annual servicing also available — the best way to avoid a mid-winter breakdown.',
     features: ['All makes and models', 'Same-day repair where possible', 'Annual servicing', 'Gas Safe certified work'],
-    quote: '"Paul came out the same day my boiler packed in. Sorted it in under an hour. Wouldn\'t use anyone else."',
+    quote: '"Great service from Paul when servicing my boiler. Quick to respond and quick to get it sorted." Ashley Mcgaw, Google review',
   },
   {
     id: 'emergency',
@@ -25,9 +25,9 @@ const servicesList = [
     cardBg: 'bg-red-50',
     title: 'Emergency Plumber',
     path: '/emergency-plumber-liverpool',
-    desc: 'Burst pipe, serious leak, no water — Paul operates a 24/7 emergency service across Liverpool and Knowsley. You call, he comes. No call centre, no waiting.',
-    features: ['Available 24/7', 'Burst pipes & major leaks', 'Flood prevention', 'Direct line to Paul'],
-    quote: '"Rang Paul at 11pm on a Sunday with a burst pipe. He was at the house within the hour. Absolute legend."',
+    desc: 'Burst pipe, serious leak, no water — Paul comes out to emergencies across Liverpool and Knowsley. You call, he comes. No call centre, no waiting.',
+    features: ['Emergency callouts', 'Burst pipes & major leaks', 'Flood prevention', 'Direct line to Paul'],
+    quote: '"Rang Paul and he was with us within the hour for a burst pipe, got straight to work and even tested the entire heating system for us." Lee-Coffey, Google review',
   },
   {
     id: 'heating',
@@ -39,7 +39,7 @@ const servicesList = [
     path: '/heating',
     desc: 'Cold radiators, noisy systems, or a full installation from scratch — Paul handles the lot. Powerflushing, pump repairs, radiator changes, smart thermostats.',
     features: ['Full system installation', 'Radiator fitting', 'Powerflushing', 'Smart controls & thermostats'],
-    quote: '"Had a powerflush done. The difference in how the radiators heat up is night and day. Should have done it years ago."',
+    quote: '"Paul helped to get some old radiators working again. We are very happy with the result and the service was excellent." Laura, Google review',
   },
   {
     id: 'plumbing',
@@ -51,7 +51,7 @@ const servicesList = [
     path: '/plumbing',
     desc: 'Taps, toilets, showers, blocked drains, pipework — the full range of domestic plumbing. From a dripping tap to a burst pipe.',
     features: ['Leaks & drips', 'Tap & toilet repairs', 'Shower installation'],
-    quote: '"Fixed a dripping tap that three other plumbers said wasn\'t worth bothering with. Paul sorted it in 15 minutes."',
+    quote: '"He replied to messages, arrived at the right time, and got into the job of installing the new tap right away." Valerie ONeill, Google review',
   },
   {
     id: 'gas',
@@ -63,7 +63,7 @@ const servicesList = [
     path: '/gas-safety-certificate-liverpool',
     desc: 'Landlords — your CP12 certificate is a legal requirement. Paul carries out gas safety inspections across Liverpool and Knowsley with fast turnaround.',
     features: ['CP12 for landlords', 'Fast turnaround', 'All gas appliances checked', 'Gas Safe registered'],
-    quote: '"Gets my gas safety done every year without fuss. Always on time and gives me the certificate the same day."',
+    quote: 'Paul is Gas Safe registered, number 221708. You can check it on the official register.',
   },
 ];
 
@@ -192,8 +192,8 @@ export default function Services() {
                 },
                 {
                   Icon: Phone,
-                  title: '24/7 Emergency',
-                  desc: 'For urgent plumbing emergencies in Knowsley, call 0151 440 2614. You speak to Paul directly, any time.',
+                  title: 'Emergency Callouts',
+                  desc: 'For urgent plumbing emergencies in Knowsley, call 0151 440 2614. You speak to Paul directly.',
                 },
               ].map(({ Icon, title, desc }, i) => (
                 <div key={i} className="rounded-2xl bg-blue-800/50 p-6 ring-1 ring-blue-700">

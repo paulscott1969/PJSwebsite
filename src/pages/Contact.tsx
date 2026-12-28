@@ -135,7 +135,7 @@ export default function Contact() {
                     <Phone className="h-7 w-7 fill-current" />
                   </div>
                   <div>
-                    <p className="text-sm font-bold uppercase tracking-widest text-gray-400">Speak to Paul (24/7)</p>
+                    <p className="text-sm font-bold uppercase tracking-widest text-gray-400">Speak to Paul</p>
                     <p className="text-3xl font-black text-blue-600">0151 440 2614</p>
                   </div>
                 </a>

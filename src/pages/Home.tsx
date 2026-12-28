@@ -41,7 +41,7 @@ export default function Home() {
                 className="will-change-transform mb-6 inline-flex items-center gap-2 rounded-full bg-blue-600/30 px-4 py-1.5 text-sm font-bold text-blue-300 ring-1 ring-blue-400/30"
               >
                 <Clock className="h-4 w-4" />
-                Burst pipe? Boiler gone? Paul&apos;s on call 24/7
+                Burst pipe? Boiler gone? Ring Paul direct
               </motion.div>
               <motion.h1
                 initial={{ opacity: 0, y: 20 }}
@@ -73,8 +73,8 @@ export default function Home() {
                 <div className="flex gap-1 mb-2">
                   {[1, 2, 3, 4, 5].map(n => <Star key={n} className="h-4 w-4 fill-yellow-400 text-yellow-400" />)}
                 </div>
-                <p className="text-sm text-blue-100 italic">&quot;Rang Paul at 11pm on a Sunday — burst pipe under the kitchen sink. He was at mine within 40 minutes and had it sorted by midnight. Saved my floorboards. Absolute legend.&quot;</p>
-                <p className="mt-2 text-xs font-bold text-blue-300">— John M, Wavertree</p>
+                <p className="text-sm text-blue-100 italic">&quot;Rang Paul and he was with us within the hour for a burst pipe, got straight to work and even tested the entire heating system for us. Brilliant job and very grateful for such a quick response and fix!&quot;</p>
+                <p className="mt-2 text-xs font-bold text-blue-300">Lee-Coffey, Google review, October 2026</p>
               </motion.div>
 
               <motion.div
@@ -215,7 +215,7 @@ export default function Home() {
           <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-4">
             {[
               { icon: Droplets, title: 'Emergency Repairs', desc: "Burst pipes, leaks, or blockages — I'll get to you fast.", link: '/emergency-plumber-liverpool' },
-              { icon: Flame, title: 'Boiler Work', desc: 'Servicing, repairs, or fitting a brand new energy-saver.', link: '/boiler-repair-servicing' },
+              { icon: Flame, title: 'Boiler Work', desc: 'Servicing, repairs, or fitting a brand new energy-saver.', link: '/boiler-repair-liverpool' },
               { icon: Thermometer, title: 'Heating Systems', desc: "Cold radiators or noisy pumps? I'll get your house warm again.", link: '/heating' },
               { icon: Wrench, title: 'General Plumbing', desc: 'Taps, toilets, showers — all the bits and bobs.', link: '/plumbing' },
             ].map((service, i) => (
@@ -233,9 +233,10 @@ export default function Home() {
                 </div>
                 <h3 className="mb-3 text-xl font-bold text-gray-900">{service.title}</h3>
                 <p className="mb-6 text-sm leading-relaxed text-gray-600">{service.desc}</p>
-                <Link to={service.link} className="inline-flex items-center gap-2 text-sm font-bold text-blue-600 hover:underline">
+                {/* Plain link: these service pages are separate HTML files, not in-app routes. */}
+                <a href={service.link} className="inline-flex items-center gap-2 text-sm font-bold text-blue-600 hover:underline">
                   See service details <ArrowRight className="h-4 w-4" />
-                </Link>
+                </a>
               </motion.div>
             ))}
           </div>
