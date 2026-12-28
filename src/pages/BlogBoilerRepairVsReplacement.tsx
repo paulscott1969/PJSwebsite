@@ -9,7 +9,7 @@ export default function BlogBoilerRepairVsReplacement() {
       <SEO
         title="Boiler Repair vs Replacement — How to Decide | PJS Plumbing Liverpool"
         description="Not sure whether to repair or replace your boiler? Liverpool plumber Paul Scott explains the 50% rule, the age × cost formula, and when it's time to let go."
-        keywords="boiler repair or replace, boiler replacement liverpool, new boiler cost, boiler repair knowsley, ECO4 boiler grant liverpool, when to replace boiler"
+        keywords="boiler repair or replace, boiler replacement liverpool, new boiler cost, boiler repair knowsley, when to replace boiler"
         canonical="https://liverpoolsplumber.co.uk/blog/boiler-repair-vs-replacement"
       />
 
@@ -119,14 +119,6 @@ export default function BlogBoilerRepairVsReplacement() {
                   <span><strong>Rising gas bills:</strong> If your usage hasn't changed but the bills keep climbing, the boiler's efficiency has dropped off a cliff.</span>
                 </li>
               </ul>
-
-              <h2 className="text-3xl font-black tracking-tight text-gray-900 mt-12 mb-6">A quick word on ECO4</h2>
-              <p>
-                If you're on certain benefits or a low income, you might qualify for a free or heavily subsidised boiler replacement through the government's ECO4 scheme. It's not something I handle directly, but I've had customers in Liverpool and Knowsley who've had their entire boiler replaced at no cost through it. It's worth checking your eligibility — you can do it online in a few minutes or ask your energy supplier.
-              </p>
-              <p>
-                I mention it because a lot of people don't know it exists, and it can completely take the cost question off the table.
-              </p>
 
               <h2 className="text-3xl font-black tracking-tight text-gray-900 mt-12 mb-6">The bottom line</h2>
               <p>

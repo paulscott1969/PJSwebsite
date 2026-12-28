@@ -13,7 +13,7 @@ const homeFaqs = [
   },
   {
     question: "Do you do emergency callouts?",
-    answer: "Yes. I operate a 24/7 emergency service for burst pipes, major leaks, and gas issues across Liverpool and Knowsley. Call 0151 440 2614 — you'll speak to me directly, not a call centre."
+    answer: "Yes. I come out for burst pipes, major leaks and boiler breakdowns across Liverpool and Knowsley. Call 0151 440 2614 and you'll speak to me directly, not a call centre. If you smell gas, ring the National Gas Emergency Service on 0800 111 999 first."
   },
   {
     question: "How quickly can you get to me?",

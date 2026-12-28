@@ -9,7 +9,7 @@ export default function ServiceAreas() {
   const areas = [
     {
       name: 'Liverpool',
-      description: 'Full coverage across Liverpool city centre and all suburbs. Rapid emergency response available 24/7.',
+      description: 'Full coverage across Liverpool city centre and all suburbs. Ring Paul direct in an emergency.',
       keywords: ['City Centre', 'Anfield', 'Everton', 'Aigburth', 'Speke', 'Walton'],
       links: [
         { title: 'Emergency Plumber in Liverpool', path: '/emergency-plumber-liverpool' },
