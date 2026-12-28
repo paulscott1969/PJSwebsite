@@ -2,6 +2,7 @@ import React, { useEffect, useState } from 'react';
 import { Clock, Tag, ArrowRight } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import SEO from '@/components/SEO';
+import { pageData } from '@/lib/pageData';
 import QuoteForm from '@/components/QuoteForm';
 
 interface BlogPost {
@@ -21,8 +22,8 @@ const categoryColours: Record<string, string> = {
 };
 
 export default function Blog() {
-  const [posts, setPosts] = useState<BlogPost[]>([]);
-  const [loading, setLoading] = useState(true);
+  const [posts, setPosts] = useState<BlogPost[]>(() => pageData().posts ?? []);
+  const [loading, setLoading] = useState(() => !pageData().posts);
 
   useEffect(() => {
     fetch('/blogs/index.json')
@@ -37,8 +38,8 @@ export default function Blog() {
   return (
     <>
       <SEO
-        title="Plumbing & Heating Tips | Liverpool & Knowsley Homeowners"
-        description="Straight-talking plumbing and heating advice for Liverpool and Knowsley homeowners and landlords. Boiler tips, emergency guides, gas safety — from Paul Scott at PJS Plumbing."
+        title="Plumbing and Heating Advice, Liverpool | PJS Plumbing"
+        description="Plain advice from Paul Scott for Liverpool homeowners and landlords. Burst pipes, boilers, gas safety checks, and how to tell if an engineer is genuine."
         keywords="plumbing blog liverpool, heating advice knowsley, boiler tips merseyside, landlord gas safety advice, local plumber blog"
         canonical="https://liverpoolsplumber.co.uk/blog"
       />

@@ -3,8 +3,8 @@ title: How to check your plumber is Gas Safe registered
 description: Anyone can claim to be Gas Safe. Here's how to verify in 30 seconds — and why it matters more than you might think.
 category: Tips
 readTime: 4 min read
-seoTitle: How to Check Your Plumber is Gas Safe Registered | PJS Plumbing Liverpool
-seoDescription: Anyone can claim to be Gas Safe. Here's how to verify in 30 seconds — and why it matters more than you might think.
+seoTitle: Gas Safe Check: Is Your Boiler Registered? | PJS Plumbing
+seoDescription: Is your boiler registered? Is your engineer Gas Safe? How to check both online, and what to do if nothing comes up. Plain help from Paul in Huyton.
 seoKeywords: gas safe register check, how to check gas safe, verify gas safe engineer, gas safe plumber liverpool, gas safe registered plumber knowsley
 canonical: https://liverpoolsplumber.co.uk/blog/check-gas-safe-registered
 ctaHeading: Need a Gas Safe Registered Plumber?
@@ -64,3 +64,17 @@ If you find out that someone who's done gas work in your home isn't on the Gas S
 I'll be honest — this is something I feel strongly about. I've seen the aftermath of dodgy gas work more times than I'd like, and it's always avoidable. Checking takes half a minute. It's free. And it could genuinely save a life.
 
 If you're ever unsure about an engineer, just check. And if you want to look me up, my Gas Safe registration number is on every invoice I send and on my ID card. I'd expect nothing less from anyone working in your home.
+
+## Is my boiler registered? How to check
+
+Look for your Building Regulations certificate first. It should have come after the boiler was fitted, by post or email. If you can't find it, go to the [Gas Safe Register website](https://www.gassaferegister.co.uk) and look for the section on Building Regulations certificates. That is the place to ask whether your boiler was notified and how to get a replacement.
+
+In England and Wales, whoever fits a new gas boiler has to make sure your local council is told within 30 days. A Gas Safe registered engineer can do that through the register. You should then get a Building Regulations certificate. Keep it safe, because you'll want it when you sell the house.
+
+### What if nothing comes up?
+
+Don't panic. The Gas Safe Register only took over in 2009, so an older boiler may not show. If yours is newer, ring whoever fitted it and ask if they notified it. If you get nowhere, contact the Gas Safe Register or your council's building control team and ask what to do next.
+
+### Is that the same as the warranty?
+
+No. The warranty is registered with the boiler maker, so you need to check that with them. Have the serial number ready.

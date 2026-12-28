@@ -4,6 +4,7 @@ import ReactMarkdown from 'react-markdown';
 import remarkGfm from 'remark-gfm';
 import { ArrowLeft, Clock, Tag } from 'lucide-react';
 import SEO from '@/components/SEO';
+import { pageData } from '@/lib/pageData';
 import QuoteForm from '@/components/QuoteForm';
 
 // ---------------------------------------------------------------------------
@@ -137,15 +138,24 @@ export default function BlogPost() {
   const { slug } = useParams<{ slug: string }>();
   const navigate = useNavigate();
 
-  const [state, setState] = useState<LoadState>('loading');
-  const [frontmatter, setFrontmatter] = useState<Partial<Frontmatter>>({});
-  const [body, setBody] = useState('');
+  // The build puts the article in the page, so it is ready straight away on first load.
+  const [first] = useState(() => {
+    const article = pageData().article;
+    return article && article.slug === slug ? parseFrontmatter(article.raw) : null;
+  });
+  const builtInSlug = React.useRef(first ? slug : undefined);
+  const [state, setState] = useState<LoadState>(first ? 'ready' : 'loading');
+  const [frontmatter, setFrontmatter] = useState<Partial<Frontmatter>>(first?.frontmatter ?? {});
+  const [body, setBody] = useState(first?.body ?? '');
 
   useEffect(() => {
     if (!slug) {
       navigate('/blog', { replace: true });
       return;
     }
+
+    if (builtInSlug.current === slug) return;
+    builtInSlug.current = undefined;
 
     setState('loading');
     setBody('');
@@ -237,6 +247,31 @@ export default function BlogPost() {
         keywords={seoKeywords}
         canonical={canonical}
         ogType="article"
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify([
+            {
+              '@context': 'https://schema.org',
+              '@type': 'Article',
+              headline: title,
+              description: seoDescription,
+              mainEntityOfPage: canonical,
+              author: { '@type': 'Person', name: 'Paul Scott', url: 'https://liverpoolsplumber.co.uk/about' },
+              publisher: { '@id': 'https://liverpoolsplumber.co.uk/#business' },
+            },
+            {
+              '@context': 'https://schema.org',
+              '@type': 'BreadcrumbList',
+              itemListElement: [
+                { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://liverpoolsplumber.co.uk/' },
+                { '@type': 'ListItem', position: 2, name: 'Blog', item: 'https://liverpoolsplumber.co.uk/blog' },
+                { '@type': 'ListItem', position: 3, name: title, item: canonical },
+              ],
+            },
+          ]),
+        }}
       />
 
       <article className="bg-gray-50 pb-24 pt-32">

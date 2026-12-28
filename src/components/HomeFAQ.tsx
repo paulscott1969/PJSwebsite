@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Plus, Minus } from 'lucide-react';
-import { motion, AnimatePresence } from 'motion/react';
+import { motion } from 'motion/react';
 
 const homeFaqs = [
   {
@@ -52,25 +52,22 @@ function FAQAccordionItem({ question, answer }: { question: string; answer: stri
     <div className="border-b border-gray-100">
       <button
         onClick={() => setIsOpen(!isOpen)}
+        aria-expanded={isOpen}
         className="flex w-full items-center justify-between py-6 text-left transition-colors hover:text-blue-600"
       >
         <span className="text-lg font-bold text-gray-900 pr-4">{question}</span>
         {isOpen ? <Minus className="h-5 w-5 shrink-0 text-blue-600" /> : <Plus className="h-5 w-5 shrink-0 text-gray-400" />}
       </button>
-      <AnimatePresence>
-        {isOpen && (
-          <motion.div
-            initial={{ height: 0, opacity: 0 }}
-            animate={{ height: 'auto', opacity: 1 }}
-            exit={{ height: 0, opacity: 0 }}
-            className="overflow-hidden"
-          >
-            <p className="pb-6 text-gray-600 leading-relaxed">
-              {answer}
-            </p>
-          </motion.div>
-        )}
-      </AnimatePresence>
+      {/* Always in the page so Google can read it; folded until tapped */}
+      <motion.div
+        initial={false}
+        animate={isOpen ? { height: 'auto', opacity: 1, visibility: 'visible' } : { height: 0, opacity: 0, transitionEnd: { visibility: 'hidden' } }}
+        className="overflow-hidden"
+      >
+        <p className="pb-6 text-gray-600 leading-relaxed">
+          {answer}
+        </p>
+      </motion.div>
     </div>
   );
 }

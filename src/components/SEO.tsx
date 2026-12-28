@@ -1,4 +1,5 @@
 import React from 'react';
+import { seoCapture } from '@/lib/pageData';
 
 interface SEOProps {
   title: string;
@@ -20,7 +21,12 @@ export default function SEO({
   noindex = false
 }: SEOProps) {
   const siteName = 'PJS Plumbing & Heating Liverpool';
-  const fullTitle = `${title} | ${siteName}`;
+  // Titles that already name PJS are used as they are.
+  const fullTitle = /\bPJS\b/.test(title) ? title : `${title} | ${siteName}`;
+
+  if (typeof document === 'undefined') {
+    seoCapture.current = { title: fullTitle, description, canonical, ogType };
+  }
 
   React.useEffect(() => {
     document.title = fullTitle;

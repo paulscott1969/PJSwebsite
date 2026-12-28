@@ -44,6 +44,8 @@
 /new-boiler-cost-liverpool   /new-boiler-cost-liverpool.html   200
 /new-boiler-liverpool   /new-boiler-liverpool.html   200
 /new-boiler-huyton   /new-boiler-huyton.html   200
+/outside-tap-installation-liverpool   /outside-tap-installation-liverpool.html   200
+/gas-engineer-huyton   /gas-engineer-huyton.html   200
 /no-hot-water-liverpool   /no-hot-water-liverpool.html   200
 /plumber-halewood   /plumber-halewood.html   200
 /plumber-huyton   /plumber-huyton.html   200
@@ -74,5 +76,24 @@
 /plumber-aintree   /plumber-aintree.html   200
 /privacy-policy   /privacy-policy.html   200
 
-# SPA catch-all (existing) — MUST remain last
-/* /app.html 200
+# App pages, built as HTML by scripts/prerender.mjs
+/about   /about.html   200
+/services   /services.html   200
+/service-areas   /service-areas.html   200
+/contact   /contact.html   200
+/faq   /faq.html   200
+/plumbing   /plumbing.html   200
+/gallery   /gallery.html   200
+/blog   /blog.html   200
+/blog/boiler-repair-vs-replacement   /blog/boiler-repair-vs-replacement.html   200
+/blog/landlord-gas-safety-check   /blog/landlord-gas-safety-check.html   200
+/blog/burst-pipe-what-to-do   /blog/burst-pipe-what-to-do.html   200
+/blog/check-gas-safe-registered   /blog/check-gas-safe-registered.html   200
+
+# Merged into one stronger page each, 28 Dec 2026
+/heating   /central-heating-liverpool   301
+/boiler-repair-servicing   /boiler-repair-liverpool   301
+/blog/radiator-cold-at-bottom   /radiator-cold-at-the-bottom   301
+
+# Anything else does not exist. MUST remain last
+/* /app.html 404

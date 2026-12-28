@@ -104,8 +104,8 @@ export default function Contact() {
   return (
     <>
       <SEO 
-        title="Contact Paul Scott | Local Plumber Liverpool &amp; Knowsley"
-        description="Get in touch with Paul Scott at PJS Plumbing. Call directly or fill in the form for a quick callback. Gas Safe registered, covering Liverpool and Knowsley."
+        title="Contact Paul Scott on 0151 440 2614 | PJS Plumbing"
+        description="Ring Paul Scott on 0151 440 2614, or fill in the form and send it to his WhatsApp. You talk to the man who does the work. Based in Huyton, L36."
         keywords="contact plumber liverpool, plumber knowsley contact, emergency plumber number liverpool, pjs plumbing contact"
         canonical="https://liverpoolsplumber.co.uk/contact"
       />

@@ -1,12 +1,13 @@
 import React, { useState, useRef, useEffect } from 'react';
-import { Link, NavLink } from 'react-router-dom';
+import { NavLink } from 'react-router-dom';
+import SiteLink from '@/components/SiteLink';
 import { Phone, Menu, X, ShieldCheck, Clock, Award, ChevronDown } from 'lucide-react';
 import { cn } from '@/lib/utils';
 
 const servicesDropdown = [
-  { name: 'Boiler Repair & Servicing', path: '/boiler-repair-servicing' },
+  { name: 'Boiler Repair & Servicing', path: '/boiler-repair-liverpool' },
   { name: 'Emergency Plumber', path: '/emergency-plumber-liverpool' },
-  { name: 'Heating: Installation & Repairs', path: '/heating' },
+  { name: 'Heating: Installation & Repairs', path: '/central-heating-liverpool' },
   { name: 'Plumbing', path: '/plumbing' },
   { name: 'Gas Safety Certificates', path: '/gas-safety-certificate-liverpool' },
   { name: 'All Services', path: '/services' },
@@ -60,10 +61,10 @@ export default function Header() {
       </div>
 
       <nav className="container mx-auto flex items-center justify-between px-6 py-4">
-        <Link to="/" className="flex flex-col">
+        <SiteLink to="/" className="flex flex-col">
           <span className="text-2xl font-black tracking-tighter text-blue-900">PJS PLUMBING</span>
           <span className="text-[10px] font-bold uppercase tracking-[0.2em] text-blue-600">&amp; Heating Services</span>
-        </Link>
+        </SiteLink>
 
         {/* Desktop Nav */}
         <div className="hidden items-center gap-8 lg:flex">
@@ -91,14 +92,14 @@ export default function Header() {
             {isServicesOpen && (
               <div className="absolute left-0 top-full mt-2 w-56 rounded-2xl border border-gray-100 bg-white py-2 shadow-xl">
                 {servicesDropdown.map((item) => (
-                  <Link
+                  <SiteLink
                     key={item.path}
                     to={item.path}
                     onClick={() => setIsServicesOpen(false)}
                     className="block px-4 py-2 text-sm font-semibold text-gray-700 hover:bg-blue-50 hover:text-blue-600 transition-colors"
                   >
                     {item.name}
-                  </Link>
+                  </SiteLink>
                 ))}
               </div>
             )}
@@ -159,14 +160,14 @@ export default function Header() {
               <p className="mb-2 text-lg font-bold text-gray-800">Services</p>
               <div className="ml-4 flex flex-col gap-2">
                 {servicesDropdown.map((item) => (
-                  <Link
+                  <SiteLink
                     key={item.path}
                     to={item.path}
                     onClick={() => setIsMenuOpen(false)}
                     className="text-sm font-semibold text-gray-600 hover:text-blue-600"
                   >
                     {item.name}
-                  </Link>
+                  </SiteLink>
                 ))}
               </div>
             </div>
